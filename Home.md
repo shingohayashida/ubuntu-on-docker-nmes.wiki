@@ -15,8 +15,19 @@ Welcome to the ubuntu-on-docker-nmes wiki!
 
 <img src="https://raw.githubusercontent.com/shingohayashida/ubuntu-on-docker-nmes/main/wiki/figs/docker_00.png" width="600" />
 
+## (Optional) Step2. GUI on Ubuntu container
+### Windows ###
+* If you want to forward the X-Window to your host, you need to install **Xming-mesa** and **Xming-fonts** from here. You can download both **Public Domain Releases** versions without payment.
+<img src="https://raw.githubusercontent.com/shingohayashida/ubuntu-on-docker-nmes/main/wiki/figs/gui_00.png" width="600" />
 
-## Step2. Download and edit docker setting files ##
+* Start **XLaunch** app and make sure **Display number** is **0**.
+<img src="https://raw.githubusercontent.com/shingohayashida/ubuntu-on-docker-nmes/main/wiki/figs/gui_01.png" width="600" />
+
+### Mac ###
+* See the following link.
+  * https://gist.github.com/cschiewek/246a244ba23da8b9f0e7b11a68bf3285
+
+## Step3. Download and edit docker setting files ##
 * Download this repository.
   * `$ git clone https://github.com/shingohayashida/ubuntu-on-docker-nmes.git`
 * Open Windows **PowerShell(Windows)** or **Terminal(Mac)** and move to ubuntu in the downloaded file.
@@ -34,7 +45,7 @@ Welcome to the ubuntu-on-docker-nmes wiki!
 
 <img src="https://raw.githubusercontent.com/shingohayashida/ubuntu-on-docker-nmes/main/wiki/figs/docker_01.png" width="600" />
 
-## Step3. Build and run a docker container ##
+## Step4. Build and run a docker container ##
 * Build a docker image. You must be on `ubuntu` having `docker-compose.yml`. It takes 5 minutes on my laptop.
   * `$ docker compose up -d`
 * Make sure the docker container running healthy.
@@ -44,27 +55,16 @@ Welcome to the ubuntu-on-docker-nmes wiki!
 * Copy a check script to the docker container.
   * `$ docker cp ../ml_examples/quick_check.py ubuntu-vm-1:/home/your_username/` or `$ cp ../ml_examples/quick_check.py (a directory you set at volumes in docker-compose.yml)`
 * You can use three type of editors: *Nano*, *Emacs* and *Vim*
-* Make sure you get "All liberaries are available!".
-  * `$ python3 quick_ckeck.py`
-
 <img src="https://raw.githubusercontent.com/shingohayashida/ubuntu-on-docker-nmes/main/wiki/figs/docker_02.png" width="600" />
 
-## Step4. Stop a docker image ##
+* Make sure you get the scatter plot on a pop-up window and "All liberaries are available!" at closing the plot.
+  * `$ python3 quick_ckeck.py`
+<img src="https://raw.githubusercontent.com/shingohayashida/ubuntu-on-docker-nmes/main/wiki/figs/docker_03.png" width="600" />
+
+## Step5. Stop a docker image ##
 * Stop the docker container.
   * `$ docker compose down`
   * **Warning!** All settings and files outside the shared directries (you set at volumes in docker-compose.yml) will be reset at stopping.
-
-## Step5. GUI on Ubuntu container
-### Windows ###
-* If you want to forward the X-Window to your host, you need to install **Xming-mesa** and **Xming-fonts** from here. You can download both **Public Domain Releases** versions without payment.
-<img src="https://raw.githubusercontent.com/shingohayashida/ubuntu-on-docker-nmes/main/wiki/figs/gui_00.png" width="600" />
-
-* Start **XLaunch** app and make sure **Display number** is **0**.
-<img src="https://raw.githubusercontent.com/shingohayashida/ubuntu-on-docker-nmes/main/wiki/figs/gui_01.png" width="600" />
-
-### Mac ###
-* See the following link.
-  * https://gist.github.com/cschiewek/246a244ba23da8b9f0e7b11a68bf3285
 
 
 ## Step6. Virtual Studio Code (VSCode) ##
