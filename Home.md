@@ -3,6 +3,7 @@ Welcome to the ubuntu-on-docker-nmes wiki!
 ## Step1. ##
 
 ## Step2. Download and edit docker setting files ##
+<img src="https://github.com/shingohayashida/ubuntu-on-docker-nmes.wiki/figs/docker_00.png" width="300" />
 
 ## Step3. Build and run a docker container ##
 
