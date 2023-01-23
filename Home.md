@@ -5,7 +5,8 @@ Welcome to the ubuntu-on-docker-nmes wiki!
 * Open Windows PowerShell(Windows) or Terminal(Mac) and try to check with [hello-world](https://hub.docker.com/_/hello-world).
   * `$ docker pull hello-world`
   * `$ docker run hello-world`
-* You can find **IMAGE ID** and "CONTAINER ID" by following commands.
+  * **Caution!** `$` means you are in bash script. Do not copy this character;)
+* You can find **IMAGE ID** and **CONTAINER ID** by following commands.
   * `$ docker images`
   * `$ docker ps -a`
 * If you want to delete an image and a container of "hello-world", execute the following commands.
@@ -25,8 +26,10 @@ Welcome to the ubuntu-on-docker-nmes wiki!
   * **TIMEZONE**
   * **volumes**
     * Setting for sharing the directory in the docker container to your Windows or Mac.
-    * This directory will not be deleted at closing the docker container. I highly recommend you to work inside the directory you set here.
-    * '(A path on Windows or Mac):(A path on Ubuntu in the docker container)'
+    * This directory will not be deleted at closing the docker container. **I highly recommend you to work inside the directory you set here.**
+    * Example for Windows: "C:/Users/hayashida/ubuntu_home:/home/shingo"
+    * Example for Mac: "/Users/jeanne/Documents/Teaching/KCL_UG_Projects/Group3rdYear2022-23/Code/:/home/jeanne"
+* '(A path on Windows or Mac):(A path on Ubuntu in the docker container)'
   * (Optional) If you want to install PyTorch and PyTorch Lightninig, please replace `Dockerfile_ubuntu22.04` to `Dockerfile_ubuntu22.04_PyTorch_cpu`.
 
 <img src="https://raw.githubusercontent.com/shingohayashida/ubuntu-on-docker-nmes/main/wiki/figs/docker_01.png" width="600" />
